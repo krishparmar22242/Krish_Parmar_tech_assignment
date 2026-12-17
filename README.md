@@ -1,4 +1,4 @@
-# Furnishka Meta Lead Fetcher
+#  Meta Lead Fetcher
 
 A self-serve CLI starter kit solution for evaluating interaction with Meta's Graph API, parsing Lead Ads data, and building a robust, idempotent tool.
 
